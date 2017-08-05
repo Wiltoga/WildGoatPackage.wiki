@@ -1,0 +1,1 @@
+![WGP icon](https://github.com/WildGoat07/WildGoatPackage-Release/blob/master/logo%20x64.png) WildGoatPackage version : no version released.
